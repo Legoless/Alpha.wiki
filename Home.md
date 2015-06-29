@@ -7,4 +7,4 @@ Alpha Wiki contains many pages that help using or developing with Alpha:
   - [Themes]()
   - [Triggers]()
 - [Development]()
-- [Frequently Asked Questions]()
+- [Frequently Asked Questions](https://github.com/Legoless/Alpha/wiki/Frequently-Asked-Questions)
