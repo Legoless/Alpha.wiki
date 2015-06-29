@@ -1,5 +1,5 @@
 Screen recording:
 
-- Use Gif-Grabber and Reflector @ Full-size iPhone 6
+- Use Licecap and Reflector @ Full-size iPhone 6
 - Record at 470x954
-- Resize to 320x*
+- Resize to 320x* with http://ezgif.com/ - ImageMagick + coalesce
