@@ -12,7 +12,7 @@ Usually what I do is: design the icon in Photoshop or Illustrator and import it 
 
 The general way to add an icon is:
 1. Create an `Assets` folder in plugin
-2. Create a subclass that will represent the icon - extend ALPHAAsset class
+2. Create a subclass that will represent the icon - extend `ALPHAAsset` class
 3. Set the `drawingSize` and `drawingBlock` properties, see example: https://github.com/Legoless/Alpha/blob/master/Alpha/Plugins/Screenshot/Assets/ALPHAScreenshotIcon.m
 
 `DrawingSize` property tells the system of the default icon size, this is used to calculate the proper scale. In general it is fine, if you leave it as it is by default. In either case, drawing block will gets a `CGRect` when called, so icon must be drawn dynamically according to the provided frame rect.
