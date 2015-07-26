@@ -6,6 +6,7 @@ Alpha Wiki contains many pages that help using or developing with Alpha:
   - [Exploration]()
   - [Customization]()
 - [Plugins]()
+  - [Application]()
   - [Bonjour]()
   - [Bootstrap]()
   - [Console]()
