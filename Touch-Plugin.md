@@ -1,0 +1,1 @@
+Touch plugin's main purpose is to display touches on screen, so it is easy for you to see where users are touching (and how strong are they touching if device supports 3D Touch).
