@@ -21,7 +21,7 @@ Alpha Wiki contains many pages that help using or developing with Alpha:
   - [Remote]()
   - [Screenshot]()
   - [State]()
-  - [Touch]()
+  - [Touch](https://github.com/Legoless/Alpha/wiki/Touch-Plugin)
   - [View]()
 - [Themes]()
   - [Color Palettes]()
